@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Article Summarizer",
+  "version": "1.0",
+  "description": "1-click extension to scrape and summarize long-form articles.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  }
+}
